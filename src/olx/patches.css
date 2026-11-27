@@ -94,8 +94,9 @@ html[data-olxd="1"] [data-testid="ad-action-box"] h4 {
   color: var(--olxd-text) !important;
 }
 
-/* The seller/contact card now sits in the main column, not the aside, and
-   paints white. Keyed on the phone block it always contains. */
+/* The contact card in the main column paints white. The seller profile
+   link is also present on cards that only offer messaging. */
+html[data-olxd="1"] [data-testid="main"] > section > div:has([data-testid="user-profile-link"]),
 html[data-olxd="1"] [data-testid="main"] > section > div:has([data-testid="phones-container"]) {
   background-color: var(--olxd-surface) !important;
 }
