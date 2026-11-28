@@ -518,6 +518,51 @@ html[data-olxd="1"] [data-testid="parameters-field-widget"] button[data-selected
   color: var(--olxd-text) !important;
 }
 
+/* The location autocomplete uses legacy palette values for the menu
+   background and the municipality/region under each suggestion. */
+html[data-olxd="1"] [data-testid="location-list"][role="listbox"] {
+  background: var(--olxd-surface-2) !important;
+}
+
+html[data-olxd="1"] [data-testid="location-list"][role="listbox"] [data-testid="location-list-item"] > div > :nth-child(2) {
+  color: var(--olxd-text-dim) !important;
+}
+
+html[data-olxd="1"] [data-testid="location-list"][role="listbox"] [data-testid="location-list-item"]:is(:hover, :focus-visible, [aria-selected="true"]) {
+  background-color: var(--olxd-surface-3) !important;
+}
+
+/* The desktop preview uses a legacy grid and cards with their own fills. */
+html[data-olxd="1"] [data-testid="preview-page-section"] > div {
+  background-color: var(--olxd-page) !important;
+}
+
+html[data-olxd="1"] [data-testid="preview-page-section"] div:has(> div > [data-cy="offer_title"]),
+html[data-olxd="1"] [data-testid="preview-page-section"] [data-cy="seller_card"],
+html[data-olxd="1"] [data-testid="preview-page-section"] div:has(> div > section .qa-static-ad-map-container) {
+  background-color: var(--olxd-surface) !important;
+}
+
+html[data-olxd="1"] [data-testid="preview-page-section"] [data-cy="offer_title"] h4 {
+  color: var(--olxd-text) !important;
+}
+
+html[data-olxd="1"] [data-testid="preview-page-section"] :is([data-testid="member-since"], [data-testid="distance-field"]) {
+  color: var(--olxd-text-dim) !important;
+}
+
+/* Both posting flows render their own preview action bar. */
+html[data-olxd="1"] [data-testid="preview-page-section"] ~ div [data-testid="submit-btn"]:enabled,
+html[data-olxd="1"] [data-testid="wizard-preview-bottom-bar"] [data-testid="wizard-preview-submit-button"]:enabled {
+  background-color: var(--olxd-accent) !important;
+  color: var(--olxd-on-accent) !important;
+}
+
+html[data-olxd="1"] [data-testid="preview-page-section"] ~ div [data-testid="submit-btn"]:enabled:hover,
+html[data-olxd="1"] [data-testid="wizard-preview-bottom-bar"] [data-testid="wizard-preview-submit-button"]:enabled:hover {
+  background-color: #6df0e8 !important;
+}
+
 /* ---- Purchase micro-frontend ------------------------------------------
    Wallet top-up: the amount choices take their text colour from the light
    theme's on-photo ink, and the outline is a light grey. */
