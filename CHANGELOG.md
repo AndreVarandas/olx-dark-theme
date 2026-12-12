@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.7](https://github.com/AndreVarandas/olx-dark-theme/compare/v0.2.6...v0.2.7) (2026-11-28)
+
+
+### Bug Fixes
+
+* theme OLX contact cards without a phone number ([3049d71](https://github.com/AndreVarandas/olx-dark-theme/commit/3049d715486e414b5da6602b00d1210c9b74b498))
+* theme OLX posting suggestions and ad preview ([3a193e2](https://github.com/AndreVarandas/olx-dark-theme/commit/3a193e203366b252c376371b9ca738c6e6fd941c))
+
 ## [0.2.6](https://github.com/AndreVarandas/olx-dark-theme/compare/v0.2.5...v0.2.6) (2026-11-17)
 
 
